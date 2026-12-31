@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 Archive — Mujeok Notes</title>
+  <meta name="description" content="My 2026, in public: 15 small projects and one first post, all built in the last ten days of December 2026. An interactive year-in-review, narratable by Google Gemini.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="2026 Archive — Mujeok Notes">
+  <meta property="og:description" content="Ten days in December, archived: 15 projects, 78 contributions, 1 first post. Built for the DEV New Year Challenge.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23091020'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' fill='%23f6c453' text-anchor='middle'%3E26%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="2026 Archive — back to top">
+      <span class="brand-mark" aria-hidden="true">26</span>
+      <span class="brand-text">Mujeok Notes <span class="brand-dim">/ 2026 Archive</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#year">Year</a>
+      <a href="#sprint">Sprint</a>
+      <a href="#work">Work</a>
+      <a href="#insights">Numbers</a>
+      <a href="#writing">Writing</a>
+      <a class="nav-ai" href="#ai">Gemini</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow">DEV New Year Challenge · Build Your 2026 Archive</p>
+        <h1 id="hero-title">My 2026,<br><span class="grad">in public.</span></h1>
+        <p class="lede" id="hero-lede">
+          I opened my GitHub account on December 22, 2026. In the ten days that followed I shipped
+          <strong id="lede-projects">15</strong> small projects, wrote my first post on DEV, and finally started
+          building in public. This page is that year, archived.
+        </p>
+        <dl class="hero-stats" id="hero-stats" aria-label="2026 in numbers">
+          <div class="stat">
+            <dt>projects</dt>
+            <dd><span class="stat-num" data-stat="projects">—</span><span class="stat-sub" data-stat="forks">+1 fork</span></dd>
+          </div>
+          <div class="stat">
+            <dt>GitHub contributions</dt>
+            <dd><span class="stat-num" data-stat="contributions">—</span></dd>
+          </div>
+          <div class="stat">
+            <dt>active days</dt>
+            <dd><span class="stat-num" data-stat="activeDays">—</span></dd>
+          </div>
+          <div class="stat">
+            <dt>commits</dt>
+            <dd><span class="stat-num" data-stat="commits">—</span></dd>
+          </div>
+          <div class="stat">
+            <dt>first DEV post</dt>
+            <dd><span class="stat-num" data-stat="posts">—</span></dd>
+          </div>
+        </dl>
+        <p class="hero-meta" id="hero-meta">Data fetched 2026-12-31 · GitHub + dev.to public APIs · Asia/Seoul</p>
+      </div>
+      <div class="stamp" aria-hidden="true">
+        <span>ARCHIVED</span>
+        <strong>2026</strong>
+        <span>DEC 31 · KST</span>
+      </div>
+    </section>
+
+    <!-- ============================== YEAR / HEATMAP ============================== -->
+    <section class="section" id="year" aria-labelledby="year-title">
+      <div class="section-head">
+        <p class="kicker">01 — The year</p>
+        <h2 id="year-title">A quiet year, then ten loud days</h2>
+        <p class="section-lede" id="year-lede">GitHub's contribution graph for 2026. 365 days, and only the last ten carry a mark.</p>
+      </div>
+      <div class="panel heatmap-panel">
+        <div class="heatmap-scroll" id="heatmap-scroll">
+          <div class="heatmap-months" id="heatmap-months" aria-hidden="true"></div>
+          <div class="heatmap-grid" id="heatmap-grid" role="img" aria-label="GitHub contributions by day in 2026"></div>
+        </div>
+        <div class="heatmap-foot">
+          <p class="heatmap-caption" id="heatmap-caption"></p>
+          <div class="heatmap-legend" aria-hidden="true">
+            <span>Less</span>
+            <i class="cell lv0"></i><i class="cell lv1"></i><i class="cell lv2"></i><i class="cell lv3"></i><i class="cell lv4"></i>
+            <span>More</span>
+          </div>
+        </div>
+        <div class="heatmap-tip" id="heatmap-tip" role="status" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============================== SPRINT ============================== -->
+    <section class="section" id="sprint" aria-labelledby="sprint-title">
+      <div class="section-head">
+        <p class="kicker">02 — The December sprint</p>
+        <h2 id="sprint-title">Dec 22 → Dec 31, one day at a time</h2>
+        <p class="section-lede">Every repository in this archive was created inside these ten days. Pick a day to see what it produced — the work list below will follow you.</p>
+      </div>
+      <div class="sprint-grid" id="sprint-grid"></div>
+      <p class="sprint-note" id="sprint-note"></p>
+    </section>
+
+    <!-- ============================== WORK ============================== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <p class="kicker">03 — The work</p>
+        <h2 id="work-title">Fifteen projects and a fork</h2>
+        <p class="section-lede">Games, agents, developer tools and one fork — in the order they appeared.</p>
+      </div>
+      <div class="work-toolbar">
+        <div class="filter-chips" id="lang-filters" role="group" aria-label="Filter by main language"></div>
+        <div class="work-tools">
+          <button class="chip ghost" id="clear-day" type="button" hidden></button>
+          <label class="select-label" for="sort-select">Sort</label>
+          <select id="sort-select">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="az">A → Z</option>
+          </select>
+        </div>
+      </div>
+      <p class="work-count" id="work-count" role="status" aria-live="polite"></p>
+      <div class="repo-grid" id="repo-grid"></div>
+      <p class="empty-note" id="work-empty" hidden>No repository matches this filter. <button type="button" class="link-btn" id="reset-filters">Reset filters</button></p>
+    </section>
+
+    <!-- ============================== INSIGHTS ============================== -->
+    <section class="section" id="insights" aria-labelledby="insights-title">
+      <div class="section-head">
+        <p class="kicker">04 — What the numbers say</p>
+        <h2 id="insights-title">Ten days, counted</h2>
+        <p class="section-lede">Small facts pulled straight from the data: commit timestamps (KST), repository languages, and the GitHub contribution graph.</p>
+      </div>
+      <div class="insight-grid" id="insight-grid"></div>
+      <div class="chart-grid">
+        <div class="panel chart-panel">
+          <h3>Commit clock <span class="h3-dim">· commits by hour, KST</span></h3>
+          <div class="clock" id="commit-clock" role="img" aria-label="Commits by hour of day in KST"></div>
+          <p class="chart-note" id="clock-note"></p>
+        </div>
+        <div class="panel chart-panel">
+          <h3>Language mix <span class="h3-dim">· share of code bytes, 15 original repos</span></h3>
+          <div class="lang-bar" id="lang-bar" role="img" aria-label="Share of code bytes by language"></div>
+          <ul class="lang-legend" id="lang-legend"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== WRITING ============================== -->
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="section-head">
+        <p class="kicker">05 — First words</p>
+        <h2 id="writing-title">The first post on DEV</h2>
+        <p class="section-lede">Four days after opening the GitHub account, the first article went up.</p>
+      </div>
+      <div class="writing-list" id="writing-list"></div>
+    </section>
+
+    <!-- ============================== GEMINI ============================== -->
+    <section class="section section-ai" id="ai" aria-labelledby="ai-title">
+      <div class="section-head">
+        <p class="kicker">06 — Best Use of Google AI</p>
+        <h2 id="ai-title">Let Google Gemini read the year back to me</h2>
+        <p class="section-lede">
+          An archive is data until someone tells its story. This page sends the verified numbers to
+          <strong>Google Gemini</strong> and asks it for a short, honest 2026 entry — chapters, the numbers that mattered,
+          and a modest look at 2027. You can also ask it anything about the archive.
+        </p>
+      </div>
+
+      <div class="ai-grid">
+        <div class="panel ai-panel">
+          <h3 class="panel-title">Bring your own key</h3>
+          <p class="ai-privacy">
+            No server, no account here. Paste a free <strong>Google AI Studio</strong> API key — it is kept in this
+            browser only (localStorage) and sent only to <code>generativelanguage.googleapis.com</code>.
+            <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Get a free key ↗</a>
+          </p>
+
+          <form id="key-form" class="field-row" autocomplete="off">
+            <label class="visually-hidden" for="gemini-key">Gemini API key</label>
+            <input id="gemini-key" type="password" inputmode="text" placeholder="AIza…" spellcheck="false" autocomplete="off">
+            <button type="submit" class="btn btn-amber" id="save-key">Save key</button>
+            <button type="button" class="btn btn-ghost" id="forget-key">Forget</button>
+          </form>
+
+          <div class="field-row">
+            <label for="gemini-model" class="field-label">Model</label>
+            <select id="gemini-model" disabled>
+              <option value="">Save a key to load models…</option>
+            </select>
+            <button type="button" class="btn btn-ghost" id="reload-models" disabled>Reload</button>
+          </div>
+
+          <div class="ai-actions">
+            <button type="button" class="btn btn-amber btn-lg" id="generate-story" disabled>
+              <span class="btn-spark" aria-hidden="true">✦</span> Generate my 2026 story with Gemini
+            </button>
+          </div>
+          <p class="ai-status" id="ai-status" role="status" aria-live="polite">Waiting for a key.</p>
+
+          <details class="prompt-details" id="prompt-details">
+            <summary>See the exact request sent to Gemini</summary>
+            <p class="prompt-note">
+              It is a single <code>generateContent</code> call with a JSON response schema. You can copy the prompt
+              into <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">Google AI Studio ↗</a> to run it by hand.
+            </p>
+            <div class="prompt-tools">
+              <button type="button" class="btn btn-ghost btn-sm" id="copy-prompt">Copy prompt</button>
+              <span class="copy-state" id="copy-state" role="status"></span>
+            </div>
+            <pre class="prompt-preview" id="prompt-preview" tabindex="0"></pre>
+          </details>
+        </div>
+
+        <div class="panel ai-output" id="ai-output" aria-live="polite">
+          <div class="ai-empty" id="ai-empty">
+            <div class="ai-empty-mark" aria-hidden="true">✦</div>
+            <p><strong>Your 2026 entry will appear here.</strong></p>
+            <p class="dim">Headline, one line, four or five chapters, the numbers that mattered, and a look ahead.
+              Generated live by Gemini from the JSON in this page — nothing else.</p>
+          </div>
+          <article class="story" id="story" hidden></article>
+        </div>
+      </div>
+
+      <div class="panel ask-panel" id="ask-panel" hidden>
+        <h3 class="panel-title">Ask the archive</h3>
+        <p class="ai-privacy">Follow-up questions go to the same Gemini model, streamed. It only knows the facts in this page.</p>
+        <form id="ask-form" class="field-row" autocomplete="off">
+          <label class="visually-hidden" for="ask-input">Question about the 2026 archive</label>
+          <input id="ask-input" type="text" placeholder="e.g. What did I build on Dec 25?" maxlength="300">
+          <button type="submit" class="btn btn-amber" id="ask-btn">Ask</button>
+        </form>
+        <div class="ask-log" id="ask-log" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Mujeok Notes · 2026 Archive</p>
+        <p class="dim">Built for the <a href="https://dev.to/challenges/new-year-2026-12-30" target="_blank" rel="noopener noreferrer">DEV New Year Challenge</a> — <em>Build Your 2026 Archive</em> · <em>Best Use of Google AI</em>.</p>
+      </div>
+      <div>
+        <p><strong>Data</strong></p>
+        <p class="dim">Public GitHub API (repositories, languages, commits, contribution graph) and the dev.to public API for <a href="https://dev.to/mujeoknotes" target="_blank" rel="noopener noreferrer">@mujeoknotes</a>, fetched 2026-12-31 (KST). No private data, no analytics, no cookies.</p>
+      </div>
+      <div>
+        <p><strong>Code &amp; disclosure</strong></p>
+        <p class="dim"><a id="repo-link" href="#" target="_blank" rel="noopener noreferrer">Source on GitHub</a> · MIT License.<br>
+          AI disclosure: this project and its submission post were built with AI assistance (see the post).</p>
+      </div>
+    </div>
+    <details class="methods">
+      <summary>How the numbers were collected</summary>
+      <ul class="dim">
+        <li><strong>Contributions</strong> come from GitHub's contribution calendar for 2026-01-01 → 2026-12-31 (GraphQL <code>contributionsCollection</code>): 58 commits, 2 issues, 1 pull request.</li>
+        <li><strong>Repositories</strong> come from the GitHub REST API: 16 public repositories created 2026-12-22 → 2026-12-31. One is a fork (excluded from project totals).</li>
+        <li><strong>Commit clock</strong> uses the author timestamps of the 74 commits on the default branches of the 15 original repositories, converted to Asia/Seoul.</li>
+        <li><strong>Language mix</strong> uses GitHub's language byte counts summed across the 15 original repositories (the fork is left out).</li>
+        <li><strong>Writing</strong> comes from the dev.to public API. Demo links were checked on 2026-12-31.</li>
+        <li><strong>Gemini</strong> is called from your browser with your own key; the request body is shown above and the page stores nothing it returns.</li>
+      </ul>
+      <p class="dim" id="generated-at"></p>
+    </details>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This archive is rendered with JavaScript from <code>data/archive-2026.json</code>. The raw data file is readable without it.</p>
+  </noscript>
+
+  <!-- Same data as data/archive-2026.json, preloaded so the page also works from disk (file://). -->
+  <script src="data/archive-2026.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/gemini.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

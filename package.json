@@ -1,0 +1,16 @@
+{
+  "name": "archive-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mujeok Notes — 2026 Archive: an interactive year-in-review with Google Gemini. DEV New Year Challenge submission.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/core.test.mjs tests/gemini.test.mjs",
+    "e2e": "node tests/e2e.mjs",
+    "screenshots": "node tests/e2e.mjs --screenshots",
+    "build:data": "python3 scripts/build_archive.py"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

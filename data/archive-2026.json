@@ -1,0 +1,2010 @@
+{
+ "meta": {
+  "title": "Mujeok Notes — 2026 Archive",
+  "generated_at": "2026-12-31T19:55:00+09:00",
+  "timezone": "Asia/Seoul",
+  "sources": [
+   "GitHub REST API — public repositories, languages, commits (2026-12-31, via gh CLI)",
+   "GitHub GraphQL API — contribution calendar 2026-01-01..2026-12-31 (2026-12-31)",
+   "dev.to public API — articles of @mujeoknotes (2026-12-31)"
+  ]
+ },
+ "profile": {
+  "display_name": "Mujeok Notes",
+  "pen_name_note": "Solo builder from South Korea — small AI agents, games and web tools.",
+  "github_login": "projunyoung0-dev",
+  "github_created_at": "2026-12-22T12:42:02Z",
+  "devto_username": "mujeoknotes",
+  "devto_joined": "2026-12-26",
+  "github_url": "https://github.com/projunyoung0-dev",
+  "devto_url": "https://dev.to/mujeoknotes"
+ },
+ "contributions": {
+  "total": 78,
+  "commits": 58,
+  "issues": 2,
+  "pull_requests": 1,
+  "reviews": 0,
+  "repos_with_commits": 15,
+  "active_days": 10,
+  "first_active_day": "2026-12-22",
+  "last_active_day": "2026-12-31",
+  "days": [
+   {
+    "date": "2026-01-01",
+    "count": 0
+   },
+   {
+    "date": "2026-01-02",
+    "count": 0
+   },
+   {
+    "date": "2026-01-03",
+    "count": 0
+   },
+   {
+    "date": "2026-01-04",
+    "count": 0
+   },
+   {
+    "date": "2026-01-05",
+    "count": 0
+   },
+   {
+    "date": "2026-01-06",
+    "count": 0
+   },
+   {
+    "date": "2026-01-07",
+    "count": 0
+   },
+   {
+    "date": "2026-01-08",
+    "count": 0
+   },
+   {
+    "date": "2026-01-09",
+    "count": 0
+   },
+   {
+    "date": "2026-01-10",
+    "count": 0
+   },
+   {
+    "date": "2026-01-11",
+    "count": 0
+   },
+   {
+    "date": "2026-01-12",
+    "count": 0
+   },
+   {
+    "date": "2026-01-13",
+    "count": 0
+   },
+   {
+    "date": "2026-01-14",
+    "count": 0
+   },
+   {
+    "date": "2026-01-15",
+    "count": 0
+   },
+   {
+    "date": "2026-01-16",
+    "count": 0
+   },
+   {
+    "date": "2026-01-17",
+    "count": 0
+   },
+   {
+    "date": "2026-01-18",
+    "count": 0
+   },
+   {
+    "date": "2026-01-19",
+    "count": 0
+   },
+   {
+    "date": "2026-01-20",
+    "count": 0
+   },
+   {
+    "date": "2026-01-21",
+    "count": 0
+   },
+   {
+    "date": "2026-01-22",
+    "count": 0
+   },
+   {
+    "date": "2026-01-23",
+    "count": 0
+   },
+   {
+    "date": "2026-01-24",
+    "count": 0
+   },
+   {
+    "date": "2026-01-25",
+    "count": 0
+   },
+   {
+    "date": "2026-01-26",
+    "count": 0
+   },
+   {
+    "date": "2026-01-27",
+    "count": 0
+   },
+   {
+    "date": "2026-01-28",
+    "count": 0
+   },
+   {
+    "date": "2026-01-29",
+    "count": 0
+   },
+   {
+    "date": "2026-01-30",
+    "count": 0
+   },
+   {
+    "date": "2026-01-31",
+    "count": 0
+   },
+   {
+    "date": "2026-02-01",
+    "count": 0
+   },
+   {
+    "date": "2026-02-02",
+    "count": 0
+   },
+   {
+    "date": "2026-02-03",
+    "count": 0
+   },
+   {
+    "date": "2026-02-04",
+    "count": 0
+   },
+   {
+    "date": "2026-02-05",
+    "count": 0
+   },
+   {
+    "date": "2026-02-06",
+    "count": 0
+   },
+   {
+    "date": "2026-02-07",
+    "count": 0
+   },
+   {
+    "date": "2026-02-08",
+    "count": 0
+   },
+   {
+    "date": "2026-02-09",
+    "count": 0
+   },
+   {
+    "date": "2026-02-10",
+    "count": 0
+   },
+   {
+    "date": "2026-02-11",
+    "count": 0
+   },
+   {
+    "date": "2026-02-12",
+    "count": 0
+   },
+   {
+    "date": "2026-02-13",
+    "count": 0
+   },
+   {
+    "date": "2026-02-14",
+    "count": 0
+   },
+   {
+    "date": "2026-02-15",
+    "count": 0
+   },
+   {
+    "date": "2026-02-16",
+    "count": 0
+   },
+   {
+    "date": "2026-02-17",
+    "count": 0
+   },
+   {
+    "date": "2026-02-18",
+    "count": 0
+   },
+   {
+    "date": "2026-02-19",
+    "count": 0
+   },
+   {
+    "date": "2026-02-20",
+    "count": 0
+   },
+   {
+    "date": "2026-02-21",
+    "count": 0
+   },
+   {
+    "date": "2026-02-22",
+    "count": 0
+   },
+   {
+    "date": "2026-02-23",
+    "count": 0
+   },
+   {
+    "date": "2026-02-24",
+    "count": 0
+   },
+   {
+    "date": "2026-02-25",
+    "count": 0
+   },
+   {
+    "date": "2026-02-26",
+    "count": 0
+   },
+   {
+    "date": "2026-02-27",
+    "count": 0
+   },
+   {
+    "date": "2026-02-28",
+    "count": 0
+   },
+   {
+    "date": "2026-03-01",
+    "count": 0
+   },
+   {
+    "date": "2026-03-02",
+    "count": 0
+   },
+   {
+    "date": "2026-03-03",
+    "count": 0
+   },
+   {
+    "date": "2026-03-04",
+    "count": 0
+   },
+   {
+    "date": "2026-03-05",
+    "count": 0
+   },
+   {
+    "date": "2026-03-06",
+    "count": 0
+   },
+   {
+    "date": "2026-03-07",
+    "count": 0
+   },
+   {
+    "date": "2026-03-08",
+    "count": 0
+   },
+   {
+    "date": "2026-03-09",
+    "count": 0
+   },
+   {
+    "date": "2026-03-10",
+    "count": 0
+   },
+   {
+    "date": "2026-03-11",
+    "count": 0
+   },
+   {
+    "date": "2026-03-12",
+    "count": 0
+   },
+   {
+    "date": "2026-03-13",
+    "count": 0
+   },
+   {
+    "date": "2026-03-14",
+    "count": 0
+   },
+   {
+    "date": "2026-03-15",
+    "count": 0
+   },
+   {
+    "date": "2026-03-16",
+    "count": 0
+   },
+   {
+    "date": "2026-03-17",
+    "count": 0
+   },
+   {
+    "date": "2026-03-18",
+    "count": 0
+   },
+   {
+    "date": "2026-03-19",
+    "count": 0
+   },
+   {
+    "date": "2026-03-20",
+    "count": 0
+   },
+   {
+    "date": "2026-03-21",
+    "count": 0
+   },
+   {
+    "date": "2026-03-22",
+    "count": 0
+   },
+   {
+    "date": "2026-03-23",
+    "count": 0
+   },
+   {
+    "date": "2026-03-24",
+    "count": 0
+   },
+   {
+    "date": "2026-03-25",
+    "count": 0
+   },
+   {
+    "date": "2026-03-26",
+    "count": 0
+   },
+   {
+    "date": "2026-03-27",
+    "count": 0
+   },
+   {
+    "date": "2026-03-28",
+    "count": 0
+   },
+   {
+    "date": "2026-03-29",
+    "count": 0
+   },
+   {
+    "date": "2026-03-30",
+    "count": 0
+   },
+   {
+    "date": "2026-03-31",
+    "count": 0
+   },
+   {
+    "date": "2026-04-01",
+    "count": 0
+   },
+   {
+    "date": "2026-04-02",
+    "count": 0
+   },
+   {
+    "date": "2026-04-03",
+    "count": 0
+   },
+   {
+    "date": "2026-04-04",
+    "count": 0
+   },
+   {
+    "date": "2026-04-05",
+    "count": 0
+   },
+   {
+    "date": "2026-04-06",
+    "count": 0
+   },
+   {
+    "date": "2026-04-07",
+    "count": 0
+   },
+   {
+    "date": "2026-04-08",
+    "count": 0
+   },
+   {
+    "date": "2026-04-09",
+    "count": 0
+   },
+   {
+    "date": "2026-04-10",
+    "count": 0
+   },
+   {
+    "date": "2026-04-11",
+    "count": 0
+   },
+   {
+    "date": "2026-04-12",
+    "count": 0
+   },
+   {
+    "date": "2026-04-13",
+    "count": 0
+   },
+   {
+    "date": "2026-04-14",
+    "count": 0
+   },
+   {
+    "date": "2026-04-15",
+    "count": 0
+   },
+   {
+    "date": "2026-04-16",
+    "count": 0
+   },
+   {
+    "date": "2026-04-17",
+    "count": 0
+   },
+   {
+    "date": "2026-04-18",
+    "count": 0
+   },
+   {
+    "date": "2026-04-19",
+    "count": 0
+   },
+   {
+    "date": "2026-04-20",
+    "count": 0
+   },
+   {
+    "date": "2026-04-21",
+    "count": 0
+   },
+   {
+    "date": "2026-04-22",
+    "count": 0
+   },
+   {
+    "date": "2026-04-23",
+    "count": 0
+   },
+   {
+    "date": "2026-04-24",
+    "count": 0
+   },
+   {
+    "date": "2026-04-25",
+    "count": 0
+   },
+   {
+    "date": "2026-04-26",
+    "count": 0
+   },
+   {
+    "date": "2026-04-27",
+    "count": 0
+   },
+   {
+    "date": "2026-04-28",
+    "count": 0
+   },
+   {
+    "date": "2026-04-29",
+    "count": 0
+   },
+   {
+    "date": "2026-04-30",
+    "count": 0
+   },
+   {
+    "date": "2026-05-01",
+    "count": 0
+   },
+   {
+    "date": "2026-05-02",
+    "count": 0
+   },
+   {
+    "date": "2026-05-03",
+    "count": 0
+   },
+   {
+    "date": "2026-05-04",
+    "count": 0
+   },
+   {
+    "date": "2026-05-05",
+    "count": 0
+   },
+   {
+    "date": "2026-05-06",
+    "count": 0
+   },
+   {
+    "date": "2026-05-07",
+    "count": 0
+   },
+   {
+    "date": "2026-05-08",
+    "count": 0
+   },
+   {
+    "date": "2026-05-09",
+    "count": 0
+   },
+   {
+    "date": "2026-05-10",
+    "count": 0
+   },
+   {
+    "date": "2026-05-11",
+    "count": 0
+   },
+   {
+    "date": "2026-05-12",
+    "count": 0
+   },
+   {
+    "date": "2026-05-13",
+    "count": 0
+   },
+   {
+    "date": "2026-05-14",
+    "count": 0
+   },
+   {
+    "date": "2026-05-15",
+    "count": 0
+   },
+   {
+    "date": "2026-05-16",
+    "count": 0
+   },
+   {
+    "date": "2026-05-17",
+    "count": 0
+   },
+   {
+    "date": "2026-05-18",
+    "count": 0
+   },
+   {
+    "date": "2026-05-19",
+    "count": 0
+   },
+   {
+    "date": "2026-05-20",
+    "count": 0
+   },
+   {
+    "date": "2026-05-21",
+    "count": 0
+   },
+   {
+    "date": "2026-05-22",
+    "count": 0
+   },
+   {
+    "date": "2026-05-23",
+    "count": 0
+   },
+   {
+    "date": "2026-05-24",
+    "count": 0
+   },
+   {
+    "date": "2026-05-25",
+    "count": 0
+   },
+   {
+    "date": "2026-05-26",
+    "count": 0
+   },
+   {
+    "date": "2026-05-27",
+    "count": 0
+   },
+   {
+    "date": "2026-05-28",
+    "count": 0
+   },
+   {
+    "date": "2026-05-29",
+    "count": 0
+   },
+   {
+    "date": "2026-05-30",
+    "count": 0
+   },
+   {
+    "date": "2026-05-31",
+    "count": 0
+   },
+   {
+    "date": "2026-06-01",
+    "count": 0
+   },
+   {
+    "date": "2026-06-02",
+    "count": 0
+   },
+   {
+    "date": "2026-06-03",
+    "count": 0
+   },
+   {
+    "date": "2026-06-04",
+    "count": 0
+   },
+   {
+    "date": "2026-06-05",
+    "count": 0
+   },
+   {
+    "date": "2026-06-06",
+    "count": 0
+   },
+   {
+    "date": "2026-06-07",
+    "count": 0
+   },
+   {
+    "date": "2026-06-08",
+    "count": 0
+   },
+   {
+    "date": "2026-06-09",
+    "count": 0
+   },
+   {
+    "date": "2026-06-10",
+    "count": 0
+   },
+   {
+    "date": "2026-06-11",
+    "count": 0
+   },
+   {
+    "date": "2026-06-12",
+    "count": 0
+   },
+   {
+    "date": "2026-06-13",
+    "count": 0
+   },
+   {
+    "date": "2026-06-14",
+    "count": 0
+   },
+   {
+    "date": "2026-06-15",
+    "count": 0
+   },
+   {
+    "date": "2026-06-16",
+    "count": 0
+   },
+   {
+    "date": "2026-06-17",
+    "count": 0
+   },
+   {
+    "date": "2026-06-18",
+    "count": 0
+   },
+   {
+    "date": "2026-06-19",
+    "count": 0
+   },
+   {
+    "date": "2026-06-20",
+    "count": 0
+   },
+   {
+    "date": "2026-06-21",
+    "count": 0
+   },
+   {
+    "date": "2026-06-22",
+    "count": 0
+   },
+   {
+    "date": "2026-06-23",
+    "count": 0
+   },
+   {
+    "date": "2026-06-24",
+    "count": 0
+   },
+   {
+    "date": "2026-06-25",
+    "count": 0
+   },
+   {
+    "date": "2026-06-26",
+    "count": 0
+   },
+   {
+    "date": "2026-06-27",
+    "count": 0
+   },
+   {
+    "date": "2026-06-28",
+    "count": 0
+   },
+   {
+    "date": "2026-06-29",
+    "count": 0
+   },
+   {
+    "date": "2026-06-30",
+    "count": 0
+   },
+   {
+    "date": "2026-07-01",
+    "count": 0
+   },
+   {
+    "date": "2026-07-02",
+    "count": 0
+   },
+   {
+    "date": "2026-07-03",
+    "count": 0
+   },
+   {
+    "date": "2026-07-04",
+    "count": 0
+   },
+   {
+    "date": "2026-07-05",
+    "count": 0
+   },
+   {
+    "date": "2026-07-06",
+    "count": 0
+   },
+   {
+    "date": "2026-07-07",
+    "count": 0
+   },
+   {
+    "date": "2026-07-08",
+    "count": 0
+   },
+   {
+    "date": "2026-07-09",
+    "count": 0
+   },
+   {
+    "date": "2026-07-10",
+    "count": 0
+   },
+   {
+    "date": "2026-07-11",
+    "count": 0
+   },
+   {
+    "date": "2026-07-12",
+    "count": 0
+   },
+   {
+    "date": "2026-07-13",
+    "count": 0
+   },
+   {
+    "date": "2026-07-14",
+    "count": 0
+   },
+   {
+    "date": "2026-07-15",
+    "count": 0
+   },
+   {
+    "date": "2026-07-16",
+    "count": 0
+   },
+   {
+    "date": "2026-07-17",
+    "count": 0
+   },
+   {
+    "date": "2026-07-18",
+    "count": 0
+   },
+   {
+    "date": "2026-07-19",
+    "count": 0
+   },
+   {
+    "date": "2026-07-20",
+    "count": 0
+   },
+   {
+    "date": "2026-07-21",
+    "count": 0
+   },
+   {
+    "date": "2026-07-22",
+    "count": 0
+   },
+   {
+    "date": "2026-07-23",
+    "count": 0
+   },
+   {
+    "date": "2026-07-24",
+    "count": 0
+   },
+   {
+    "date": "2026-07-25",
+    "count": 0
+   },
+   {
+    "date": "2026-07-26",
+    "count": 0
+   },
+   {
+    "date": "2026-07-27",
+    "count": 0
+   },
+   {
+    "date": "2026-07-28",
+    "count": 0
+   },
+   {
+    "date": "2026-07-29",
+    "count": 0
+   },
+   {
+    "date": "2026-07-30",
+    "count": 0
+   },
+   {
+    "date": "2026-07-31",
+    "count": 0
+   },
+   {
+    "date": "2026-08-01",
+    "count": 0
+   },
+   {
+    "date": "2026-08-02",
+    "count": 0
+   },
+   {
+    "date": "2026-08-03",
+    "count": 0
+   },
+   {
+    "date": "2026-08-04",
+    "count": 0
+   },
+   {
+    "date": "2026-08-05",
+    "count": 0
+   },
+   {
+    "date": "2026-08-06",
+    "count": 0
+   },
+   {
+    "date": "2026-08-07",
+    "count": 0
+   },
+   {
+    "date": "2026-08-08",
+    "count": 0
+   },
+   {
+    "date": "2026-08-09",
+    "count": 0
+   },
+   {
+    "date": "2026-08-10",
+    "count": 0
+   },
+   {
+    "date": "2026-08-11",
+    "count": 0
+   },
+   {
+    "date": "2026-08-12",
+    "count": 0
+   },
+   {
+    "date": "2026-08-13",
+    "count": 0
+   },
+   {
+    "date": "2026-08-14",
+    "count": 0
+   },
+   {
+    "date": "2026-08-15",
+    "count": 0
+   },
+   {
+    "date": "2026-08-16",
+    "count": 0
+   },
+   {
+    "date": "2026-08-17",
+    "count": 0
+   },
+   {
+    "date": "2026-08-18",
+    "count": 0
+   },
+   {
+    "date": "2026-08-19",
+    "count": 0
+   },
+   {
+    "date": "2026-08-20",
+    "count": 0
+   },
+   {
+    "date": "2026-08-21",
+    "count": 0
+   },
+   {
+    "date": "2026-08-22",
+    "count": 0
+   },
+   {
+    "date": "2026-08-23",
+    "count": 0
+   },
+   {
+    "date": "2026-08-24",
+    "count": 0
+   },
+   {
+    "date": "2026-08-25",
+    "count": 0
+   },
+   {
+    "date": "2026-08-26",
+    "count": 0
+   },
+   {
+    "date": "2026-08-27",
+    "count": 0
+   },
+   {
+    "date": "2026-08-28",
+    "count": 0
+   },
+   {
+    "date": "2026-08-29",
+    "count": 0
+   },
+   {
+    "date": "2026-08-30",
+    "count": 0
+   },
+   {
+    "date": "2026-08-31",
+    "count": 0
+   },
+   {
+    "date": "2026-09-01",
+    "count": 0
+   },
+   {
+    "date": "2026-09-02",
+    "count": 0
+   },
+   {
+    "date": "2026-09-03",
+    "count": 0
+   },
+   {
+    "date": "2026-09-04",
+    "count": 0
+   },
+   {
+    "date": "2026-09-05",
+    "count": 0
+   },
+   {
+    "date": "2026-09-06",
+    "count": 0
+   },
+   {
+    "date": "2026-09-07",
+    "count": 0
+   },
+   {
+    "date": "2026-09-08",
+    "count": 0
+   },
+   {
+    "date": "2026-09-09",
+    "count": 0
+   },
+   {
+    "date": "2026-09-10",
+    "count": 0
+   },
+   {
+    "date": "2026-09-11",
+    "count": 0
+   },
+   {
+    "date": "2026-09-12",
+    "count": 0
+   },
+   {
+    "date": "2026-09-13",
+    "count": 0
+   },
+   {
+    "date": "2026-09-14",
+    "count": 0
+   },
+   {
+    "date": "2026-09-15",
+    "count": 0
+   },
+   {
+    "date": "2026-09-16",
+    "count": 0
+   },
+   {
+    "date": "2026-09-17",
+    "count": 0
+   },
+   {
+    "date": "2026-09-18",
+    "count": 0
+   },
+   {
+    "date": "2026-09-19",
+    "count": 0
+   },
+   {
+    "date": "2026-09-20",
+    "count": 0
+   },
+   {
+    "date": "2026-09-21",
+    "count": 0
+   },
+   {
+    "date": "2026-09-22",
+    "count": 0
+   },
+   {
+    "date": "2026-09-23",
+    "count": 0
+   },
+   {
+    "date": "2026-09-24",
+    "count": 0
+   },
+   {
+    "date": "2026-09-25",
+    "count": 0
+   },
+   {
+    "date": "2026-09-26",
+    "count": 0
+   },
+   {
+    "date": "2026-09-27",
+    "count": 0
+   },
+   {
+    "date": "2026-09-28",
+    "count": 0
+   },
+   {
+    "date": "2026-09-29",
+    "count": 0
+   },
+   {
+    "date": "2026-09-30",
+    "count": 0
+   },
+   {
+    "date": "2026-10-01",
+    "count": 0
+   },
+   {
+    "date": "2026-10-02",
+    "count": 0
+   },
+   {
+    "date": "2026-10-03",
+    "count": 0
+   },
+   {
+    "date": "2026-10-04",
+    "count": 0
+   },
+   {
+    "date": "2026-10-05",
+    "count": 0
+   },
+   {
+    "date": "2026-10-06",
+    "count": 0
+   },
+   {
+    "date": "2026-10-07",
+    "count": 0
+   },
+   {
+    "date": "2026-10-08",
+    "count": 0
+   },
+   {
+    "date": "2026-10-09",
+    "count": 0
+   },
+   {
+    "date": "2026-10-10",
+    "count": 0
+   },
+   {
+    "date": "2026-10-11",
+    "count": 0
+   },
+   {
+    "date": "2026-10-12",
+    "count": 0
+   },
+   {
+    "date": "2026-10-13",
+    "count": 0
+   },
+   {
+    "date": "2026-10-14",
+    "count": 0
+   },
+   {
+    "date": "2026-10-15",
+    "count": 0
+   },
+   {
+    "date": "2026-10-16",
+    "count": 0
+   },
+   {
+    "date": "2026-10-17",
+    "count": 0
+   },
+   {
+    "date": "2026-10-18",
+    "count": 0
+   },
+   {
+    "date": "2026-10-19",
+    "count": 0
+   },
+   {
+    "date": "2026-10-20",
+    "count": 0
+   },
+   {
+    "date": "2026-10-21",
+    "count": 0
+   },
+   {
+    "date": "2026-10-22",
+    "count": 0
+   },
+   {
+    "date": "2026-10-23",
+    "count": 0
+   },
+   {
+    "date": "2026-10-24",
+    "count": 0
+   },
+   {
+    "date": "2026-10-25",
+    "count": 0
+   },
+   {
+    "date": "2026-10-26",
+    "count": 0
+   },
+   {
+    "date": "2026-10-27",
+    "count": 0
+   },
+   {
+    "date": "2026-10-28",
+    "count": 0
+   },
+   {
+    "date": "2026-10-29",
+    "count": 0
+   },
+   {
+    "date": "2026-10-30",
+    "count": 0
+   },
+   {
+    "date": "2026-10-31",
+    "count": 0
+   },
+   {
+    "date": "2026-11-01",
+    "count": 0
+   },
+   {
+    "date": "2026-11-02",
+    "count": 0
+   },
+   {
+    "date": "2026-11-03",
+    "count": 0
+   },
+   {
+    "date": "2026-11-04",
+    "count": 0
+   },
+   {
+    "date": "2026-11-05",
+    "count": 0
+   },
+   {
+    "date": "2026-11-06",
+    "count": 0
+   },
+   {
+    "date": "2026-11-07",
+    "count": 0
+   },
+   {
+    "date": "2026-11-08",
+    "count": 0
+   },
+   {
+    "date": "2026-11-09",
+    "count": 0
+   },
+   {
+    "date": "2026-11-10",
+    "count": 0
+   },
+   {
+    "date": "2026-11-11",
+    "count": 0
+   },
+   {
+    "date": "2026-11-12",
+    "count": 0
+   },
+   {
+    "date": "2026-11-13",
+    "count": 0
+   },
+   {
+    "date": "2026-11-14",
+    "count": 0
+   },
+   {
+    "date": "2026-11-15",
+    "count": 0
+   },
+   {
+    "date": "2026-11-16",
+    "count": 0
+   },
+   {
+    "date": "2026-11-17",
+    "count": 0
+   },
+   {
+    "date": "2026-11-18",
+    "count": 0
+   },
+   {
+    "date": "2026-11-19",
+    "count": 0
+   },
+   {
+    "date": "2026-11-20",
+    "count": 0
+   },
+   {
+    "date": "2026-11-21",
+    "count": 0
+   },
+   {
+    "date": "2026-11-22",
+    "count": 0
+   },
+   {
+    "date": "2026-11-23",
+    "count": 0
+   },
+   {
+    "date": "2026-11-24",
+    "count": 0
+   },
+   {
+    "date": "2026-11-25",
+    "count": 0
+   },
+   {
+    "date": "2026-11-26",
+    "count": 0
+   },
+   {
+    "date": "2026-11-27",
+    "count": 0
+   },
+   {
+    "date": "2026-11-28",
+    "count": 0
+   },
+   {
+    "date": "2026-11-29",
+    "count": 0
+   },
+   {
+    "date": "2026-11-30",
+    "count": 0
+   },
+   {
+    "date": "2026-12-01",
+    "count": 0
+   },
+   {
+    "date": "2026-12-02",
+    "count": 0
+   },
+   {
+    "date": "2026-12-03",
+    "count": 0
+   },
+   {
+    "date": "2026-12-04",
+    "count": 0
+   },
+   {
+    "date": "2026-12-05",
+    "count": 0
+   },
+   {
+    "date": "2026-12-06",
+    "count": 0
+   },
+   {
+    "date": "2026-12-07",
+    "count": 0
+   },
+   {
+    "date": "2026-12-08",
+    "count": 0
+   },
+   {
+    "date": "2026-12-09",
+    "count": 0
+   },
+   {
+    "date": "2026-12-10",
+    "count": 0
+   },
+   {
+    "date": "2026-12-11",
+    "count": 0
+   },
+   {
+    "date": "2026-12-12",
+    "count": 0
+   },
+   {
+    "date": "2026-12-13",
+    "count": 0
+   },
+   {
+    "date": "2026-12-14",
+    "count": 0
+   },
+   {
+    "date": "2026-12-15",
+    "count": 0
+   },
+   {
+    "date": "2026-12-16",
+    "count": 0
+   },
+   {
+    "date": "2026-12-17",
+    "count": 0
+   },
+   {
+    "date": "2026-12-18",
+    "count": 0
+   },
+   {
+    "date": "2026-12-19",
+    "count": 0
+   },
+   {
+    "date": "2026-12-20",
+    "count": 0
+   },
+   {
+    "date": "2026-12-21",
+    "count": 0
+   },
+   {
+    "date": "2026-12-22",
+    "count": 6
+   },
+   {
+    "date": "2026-12-23",
+    "count": 10
+   },
+   {
+    "date": "2026-12-24",
+    "count": 2
+   },
+   {
+    "date": "2026-12-25",
+    "count": 14
+   },
+   {
+    "date": "2026-12-26",
+    "count": 21
+   },
+   {
+    "date": "2026-12-27",
+    "count": 7
+   },
+   {
+    "date": "2026-12-28",
+    "count": 1
+   },
+   {
+    "date": "2026-12-29",
+    "count": 4
+   },
+   {
+    "date": "2026-12-30",
+    "count": 9
+   },
+   {
+    "date": "2026-12-31",
+    "count": 4
+   }
+  ]
+ },
+ "repos": [
+  {
+   "name": "jeopsupyo",
+   "url": "https://github.com/projunyoung0-dev/jeopsupyo",
+   "description": "접수표 — AI가 뽑은 자격증 1위, 2027년 접수표로 (GenRank.com 개발 부문 출품작)",
+   "tagline": "A weekly map of Korea's AI-recommended certificate rankings, so you can see how often the \"#1 pick\" actually holds.",
+   "created_at": "2026-12-22T12:47:38Z",
+   "created_kst": "2026-12-22T21:47:38+09:00",
+   "created_day": "2026-12-22",
+   "created_weekday": "Tue",
+   "pushed_kst": "2026-12-28T09:32:22+09:00",
+   "language": "Python",
+   "languages": {
+    "Python": 204275,
+    "HTML": 139286,
+    "CSS": 97902,
+    "JavaScript": 71767
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 436340,
+   "commits": 28,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/jeopsupyo/"
+  },
+  {
+   "name": "gotgam-runway-2027",
+   "url": "https://github.com/projunyoung0-dev/gotgam-runway-2027",
+   "description": "GOTGAM!! — Runway AI Festival 2027 · Gaming prototype (playable in browser)",
+   "tagline": "GOTGAM!! — a one-button arcade retelling of the Korean folk tale \"The Tiger and the Dried Persimmon\", made for Runway AI Festival 2027 (Gaming prototype).",
+   "created_at": "2026-12-22T15:03:51Z",
+   "created_kst": "2026-12-23T00:03:51+09:00",
+   "created_day": "2026-12-23",
+   "created_weekday": "Wed",
+   "pushed_kst": "2026-12-23T04:02:30+09:00",
+   "language": "HTML",
+   "languages": {
+    "HTML": 76922
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 3650,
+   "commits": 3,
+   "homepage": "https://projunyoung0-dev.github.io/gotgam-runway-2027/",
+   "demo_url": "https://projunyoung0-dev.github.io/gotgam-runway-2027/"
+  },
+  {
+   "name": "flick-or-flop",
+   "url": "https://github.com/projunyoung0-dev/flick-or-flop",
+   "description": "FLICK OR FLOP — a 60-second, one-click booth arcade mini-game (Cloud9 x JetBrains Sky's The Limit Hackathon 2026, Category 3). Vanilla canvas + Web Audio, offline local leaderboard, built & audited with JetBrains Junie.",
+   "tagline": "FLICK OR FLOP — a 60-second, one-mouse booth arcade game for the Cloud9 × JetBrains \"Sky's The Limit\" Hackathon (Category 3).",
+   "created_at": "2026-12-25T08:58:22Z",
+   "created_kst": "2026-12-25T17:58:22+09:00",
+   "created_day": "2026-12-25",
+   "created_weekday": "Fri",
+   "pushed_kst": "2026-12-25T18:31:57+09:00",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 40116,
+    "CSS": 19282,
+    "HTML": 5691
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 696,
+   "commits": 9,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/flick-or-flop/"
+  },
+  {
+   "name": "signback-iris5",
+   "url": "https://github.com/projunyoung0-dev/signback-iris5",
+   "description": "SignBack — ASL practice that reads your signing, not your voice. Built for The IRIS 5 Hackathon (Sign-Speak, 2026-27) by Mujeok Notes.",
+   "tagline": "SignBack — free ASL practice that reads your signing, not your voice. Built for The IRIS 5 Hackathon (Sign-Speak).",
+   "created_at": "2026-12-25T09:31:37Z",
+   "created_kst": "2026-12-25T18:31:37+09:00",
+   "created_day": "2026-12-25",
+   "created_weekday": "Fri",
+   "pushed_kst": "2026-12-31T13:24:44+09:00",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 58677,
+    "CSS": 18708,
+    "HTML": 3213
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 309,
+   "commits": 2,
+   "homepage": "https://projunyoung0-dev.github.io/signback-iris5/",
+   "demo_url": "https://projunyoung0-dev.github.io/signback-iris5/"
+  },
+  {
+   "name": "zombie-hide-seek",
+   "url": "https://github.com/projunyoung0-dev/zombie-hide-seek",
+   "description": "밤의 복도: 좀비 숨바꼭질 — 웹 체험판 (혼자 하기: 생존자 vs AI 좀비 · 좀비 vs AI 생존자)",
+   "tagline": "밤의 복도: 좀비 숨바꼭질 — a browser hide-and-seek experience against an AI zombie (Korean).",
+   "created_at": "2026-12-25T14:33:12Z",
+   "created_kst": "2026-12-25T23:33:12+09:00",
+   "created_day": "2026-12-25",
+   "created_weekday": "Fri",
+   "pushed_kst": "2026-12-25T23:33:36+09:00",
+   "language": "HTML",
+   "languages": {
+    "HTML": 134267
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 3174,
+   "commits": 3,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/zombie-hide-seek/"
+  },
+  {
+   "name": "neon-drop",
+   "url": "https://github.com/projunyoung0-dev/neon-drop",
+   "description": "NEON DROP - block puzzle web game",
+   "tagline": "NEON DROP — a block puzzle web game.",
+   "created_at": "2026-12-25T15:20:08Z",
+   "created_kst": "2026-12-26T00:20:08+09:00",
+   "created_day": "2026-12-26",
+   "created_weekday": "Sat",
+   "pushed_kst": "2026-12-31T13:49:17+09:00",
+   "language": "HTML",
+   "languages": {
+    "HTML": 54085
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 18,
+   "commits": 1,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/neon-drop/"
+  },
+  {
+   "name": "hackmas-ugly-sweater-cardwall",
+   "url": "https://github.com/projunyoung0-dev/hackmas-ugly-sweater-cardwall",
+   "description": "🧶 The Ugly Sweater Cardwall — GitHub issues posted by The Ugly Sweater Oracle (Fly.io Hack-mas 2026). One issue = one gloriously tacky sweater.",
+   "tagline": "The Ugly Sweater Cardwall — every GitHub issue becomes one gloriously tacky sweater (Fly.io Hack-mas 2026).",
+   "created_at": "2026-12-26T09:03:38Z",
+   "created_kst": "2026-12-26T18:03:38+09:00",
+   "created_day": "2026-12-26",
+   "created_weekday": "Sat",
+   "pushed_kst": "2026-12-26T18:07:16+09:00",
+   "language": null,
+   "languages": {},
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 1,
+   "commits": 2,
+   "homepage": "https://hackmas-notes-callv.sprites.app",
+   "demo_url": "https://hackmas-notes-callv.sprites.app"
+  },
+  {
+   "name": "hackmas-ugly-sweater-oracle",
+   "url": "https://github.com/projunyoung0-dev/hackmas-ugly-sweater-oracle",
+   "description": "🎄🧶 The Ugly Sweater Oracle — a gloriously tacky personal agent on a Fly.io Sprite. Reads GitHub through a Sprites connector (key never enters the Sprite) and knits your message into a unique ugly Christmas sweater SVG, then hangs it on a GitHub cardwall. Fly.io Hack-mas 2026 · Ugliest Sweater Award entry.",
+   "tagline": "The Ugly Sweater Oracle — a personal agent on a Fly.io Sprite that knits your message into a unique ugly Christmas sweater SVG and hangs it on GitHub.",
+   "created_at": "2026-12-26T09:03:42Z",
+   "created_kst": "2026-12-26T18:03:42+09:00",
+   "created_day": "2026-12-26",
+   "created_weekday": "Sat",
+   "pushed_kst": "2026-12-26T18:06:58+09:00",
+   "language": "Python",
+   "languages": {
+    "Python": 43179,
+    "JavaScript": 20539,
+    "CSS": 18889,
+    "HTML": 7923
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 3148,
+   "commits": 13,
+   "homepage": "https://hackmas-notes-callv.sprites.app",
+   "demo_url": "https://hackmas-notes-callv.sprites.app"
+  },
+  {
+   "name": "sentry-agent-tracing",
+   "url": "https://github.com/projunyoung0-dev/sentry-agent-tracing",
+   "description": "Mujeok Outing Agent — Sentry Agent Tracing Challenge submission (v1 vs v2 traces, Sentry Agent Tracing)",
+   "tagline": "Mujeok Outing Agent — a tiny tool-calling weather agent, traced with Sentry Agent Tracing (v1 vs v2 traces).",
+   "created_at": "2026-12-27T00:06:27Z",
+   "created_kst": "2026-12-27T09:06:27+09:00",
+   "created_day": "2026-12-27",
+   "created_weekday": "Sun",
+   "pushed_kst": "2026-12-27T09:12:22+09:00",
+   "language": "Python",
+   "languages": {
+    "Python": 20019
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 941,
+   "commits": 2,
+   "homepage": null,
+   "demo_url": null
+  },
+  {
+   "name": "quickcalc-hub",
+   "url": "https://github.com/projunyoung0-dev/quickcalc-hub",
+   "description": "QuickCalc Hub — free, fast everyday calculators by Mujeok Notes. Age, dates, dog age, pregnancy due date, compound interest, hourly-to-salary, freelance rate, discount, tip split, percentage, and unit conversion.",
+   "tagline": "QuickCalc Hub — 12 free, fast everyday calculators for money, dates and quick math.",
+   "created_at": "2026-12-27T07:23:45Z",
+   "created_kst": "2026-12-27T16:23:45+09:00",
+   "created_day": "2026-12-27",
+   "created_weekday": "Sun",
+   "pushed_kst": "2026-12-27T16:48:27+09:00",
+   "language": "Python",
+   "languages": {
+    "Python": 182645,
+    "JavaScript": 55178,
+    "CSS": 19313,
+    "HTML": 244
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [
+    "calculator",
+    "github-pages",
+    "seo",
+    "vanilla-javascript"
+   ],
+   "stars": 0,
+   "size_kb": 218,
+   "commits": 1,
+   "homepage": "https://projunyoung0-dev.github.io/quickcalc-hub/",
+   "demo_url": "https://projunyoung0-dev.github.io/quickcalc-hub/"
+  },
+  {
+   "name": "localfilekit",
+   "url": "https://github.com/projunyoung0-dev/localfilekit",
+   "description": "LocalFileKit — free browser-only tools for SRT/VTT subtitles, CSV encoding repair, CSV ↔ JSON and JSON formatting. No uploads. By Mujeok Notes.",
+   "tagline": "LocalFileKit — browser-only subtitle, CSV and JSON tools. No uploads, no accounts, no trackers.",
+   "created_at": "2026-12-27T07:51:51Z",
+   "created_kst": "2026-12-27T16:51:51+09:00",
+   "created_day": "2026-12-27",
+   "created_weekday": "Sun",
+   "pushed_kst": "2026-12-27T16:55:18+09:00",
+   "language": "HTML",
+   "languages": {
+    "HTML": 210678,
+    "Python": 151540,
+    "JavaScript": 139895,
+    "CSS": 27094
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [
+    "csv",
+    "json",
+    "subtitles"
+   ],
+   "stars": 0,
+   "size_kb": 504,
+   "commits": 1,
+   "homepage": "https://projunyoung0-dev.github.io/localfilekit/",
+   "demo_url": "https://projunyoung0-dev.github.io/localfilekit/"
+  },
+  {
+   "name": "pgvector-agent-memory",
+   "url": "https://github.com/projunyoung0-dev/pgvector-agent-memory",
+   "description": "Repro scripts: giving a Python AI agent persistent memory with PostgreSQL + pgvector (schema, 5.6k synthetic rows, recall/dedupe/forget queries, EXPLAIN plans). By Mujeok Notes.",
+   "tagline": "PostgreSQL + pgvector reproduction scripts for giving a small Python AI agent persistent memory: remember, dedupe, recall, budget, forget.",
+   "created_at": "2026-12-28T18:12:55Z",
+   "created_kst": "2026-12-29T03:12:55+09:00",
+   "created_day": "2026-12-29",
+   "created_weekday": "Tue",
+   "pushed_kst": "2026-12-29T03:18:37+09:00",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 1908
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 15,
+   "commits": 3,
+   "homepage": null,
+   "demo_url": null
+  },
+  {
+   "name": "bytex",
+   "url": "https://github.com/projunyoung0-dev/bytex",
+   "description": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-point money and adapters for Binance, Bybit, OKX, Kraken, Bitget, Gate, KuCoin and Hyperliquid.",
+   "tagline": "Bytex — a fork of an event-driven algorithmic trading engine for .NET (Apache-2.0). Not counted in this archive's totals.",
+   "created_at": "2026-12-29T19:19:34Z",
+   "created_kst": "2026-12-30T04:19:34+09:00",
+   "created_day": "2026-12-30",
+   "created_weekday": "Wed",
+   "pushed_kst": "2026-12-30T04:28:21+09:00",
+   "language": "C#",
+   "languages": {
+    "C#": 9668811,
+    "Dockerfile": 779
+   },
+   "is_fork": true,
+   "license": "Apache-2.0",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 3805,
+   "commits": 9,
+   "homepage": "https://bytex.technology",
+   "demo_url": null
+  },
+  {
+   "name": "anomapay-privacy-lens",
+   "url": "https://github.com/projunyoung0-dev/anomapay-privacy-lens",
+   "description": "",
+   "tagline": "Privacy Lens — a single-file explorer that shows exactly what a payment reveals, for the BNB Privacy Hackathon (AnomaPay track).",
+   "created_at": "2026-12-29T23:41:37Z",
+   "created_kst": "2026-12-30T08:41:37+09:00",
+   "created_day": "2026-12-30",
+   "created_weekday": "Wed",
+   "pushed_kst": "2026-12-30T08:55:37+09:00",
+   "language": "HTML",
+   "languages": {
+    "HTML": 133227
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 2354,
+   "commits": 3,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/anomapay-privacy-lens/"
+  },
+  {
+   "name": "stellar-orbit-pulse",
+   "url": "https://github.com/projunyoung0-dev/stellar-orbit-pulse",
+   "description": "",
+   "tagline": "OrbitPulse — an instant Stellar Testnet payment-proof and receipt explorer.",
+   "created_at": "2026-12-30T06:33:56Z",
+   "created_kst": "2026-12-30T15:33:56+09:00",
+   "created_day": "2026-12-30",
+   "created_weekday": "Wed",
+   "pushed_kst": "2026-12-30T15:39:01+09:00",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 83199,
+    "CSS": 60644,
+    "Python": 23005,
+    "HTML": 15052
+   },
+   "is_fork": false,
+   "license": "MIT",
+   "topics": [],
+   "stars": 0,
+   "size_kb": 1371,
+   "commits": 1,
+   "homepage": null,
+   "demo_url": "https://projunyoung0-dev.github.io/stellar-orbit-pulse/"
+  },
+  {
+   "name": "swiftfox-armor-bot",
+   "url": "https://github.com/projunyoung0-dev/swiftfox-armor-bot",
+   "description": "SwiftFox — an original battle.training Armor ladder controller (bot: swiftfox). Paid promotion: battle.training Bot Bounty.",
+   "tagline": "SwiftFox — a single-file ARMOR controller bot for battle.training (Season 3 rules), written for the battle.training Bot Bounty.",
+   "created_at": "2026-12-31T08:34:36Z",
+   "created_kst": "2026-12-31T17:34:36+09:00",
+   "created_day": "2026-12-31",
+   "created_weekday": "Thu",
+   "pushed_kst": "2026-12-31T17:39:57+09:00",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 21744
+   },
+   "is_fork": false,
+   "license": null,
+   "topics": [],
+   "stars": 0,
+   "size_kb": 9,
+   "commits": 2,
+   "homepage": null,
+   "demo_url": "https://battle.training/bots/swiftfox"
+  }
+ ],
+ "commit_times_kst": [
+  "2026-12-22T12:43:37Z",
+  "2026-12-22T12:53:35Z",
+  "2026-12-22T12:57:07Z",
+  "2026-12-22T12:57:59Z",
+  "2026-12-22T13:01:44Z",
+  "2026-12-22T13:02:33Z",
+  "2026-12-22T15:03:02Z",
+  "2026-12-22T15:06:30Z",
+  "2026-12-22T15:46:09Z",
+  "2026-12-22T15:49:29Z",
+  "2026-12-22T16:06:23Z",
+  "2026-12-22T16:08:34Z",
+  "2026-12-22T16:35:55Z",
+  "2026-12-22T16:37:31Z",
+  "2026-12-22T16:55:49Z",
+  "2026-12-22T16:57:11Z",
+  "2026-12-22T18:54:07Z",
+  "2026-12-22T20:31:12Z",
+  "2026-12-22T20:32:58Z",
+  "2026-12-23T12:41:02Z",
+  "2026-12-23T12:44:34Z",
+  "2026-12-23T20:49:25Z",
+  "2026-12-23T20:53:33Z",
+  "2026-12-23T21:07:35Z",
+  "2026-12-23T21:09:40Z",
+  "2026-12-24T15:40:57Z",
+  "2026-12-24T15:44:28Z",
+  "2026-12-25T09:19:46Z",
+  "2026-12-25T09:20:27Z",
+  "2026-12-25T09:20:43Z",
+  "2026-12-25T09:29:26Z",
+  "2026-12-25T09:29:34Z",
+  "2026-12-25T09:30:04Z",
+  "2026-12-25T09:30:16Z",
+  "2026-12-25T09:31:17Z",
+  "2026-12-25T09:31:41Z",
+  "2026-12-25T09:31:57Z",
+  "2026-12-25T14:33:33Z",
+  "2026-12-25T14:33:34Z",
+  "2026-12-25T14:33:35Z",
+  "2026-12-25T15:20:14Z",
+  "2026-12-26T05:49:53Z",
+  "2026-12-26T05:52:50Z",
+  "2026-12-26T09:03:40Z",
+  "2026-12-26T09:03:44Z",
+  "2026-12-26T09:06:46Z",
+  "2026-12-26T09:06:47Z",
+  "2026-12-26T09:06:48Z",
+  "2026-12-26T09:06:49Z",
+  "2026-12-26T09:06:50Z",
+  "2026-12-26T09:06:51Z",
+  "2026-12-26T09:06:52Z",
+  "2026-12-26T09:06:53Z",
+  "2026-12-26T09:06:54Z",
+  "2026-12-26T09:06:55Z",
+  "2026-12-26T09:06:56Z",
+  "2026-12-26T09:06:58Z",
+  "2026-12-26T09:07:16Z",
+  "2026-12-27T00:08:58Z",
+  "2026-12-27T00:12:18Z",
+  "2026-12-27T07:41:40Z",
+  "2026-12-27T07:50:15Z",
+  "2026-12-28T00:31:34Z",
+  "2026-12-28T00:32:21Z",
+  "2026-12-28T18:16:08Z",
+  "2026-12-28T18:17:33Z",
+  "2026-12-28T18:18:35Z",
+  "2026-12-29T23:27:00Z",
+  "2026-12-29T23:53:37Z",
+  "2026-12-29T23:55:36Z",
+  "2026-12-30T06:35:28Z",
+  "2026-12-31T04:24:43Z",
+  "2026-12-31T08:33:31Z",
+  "2026-12-31T08:39:56Z"
+ ],
+ "commit_hours_kst": [
+  7,
+  6,
+  0,
+  4,
+  0,
+  4,
+  2,
+  0,
+  3,
+  4,
+  0,
+  0,
+  0,
+  1,
+  2,
+  1,
+  2,
+  2,
+  25,
+  0,
+  0,
+  6,
+  2,
+  3
+ ],
+ "writing": [
+  {
+   "title": "Sentry showed my weather agent wasting 57.7% of its input tokens — and crashing on a city that doesn't exist",
+   "url": "https://dev.to/mujeoknotes/sentry-showed-my-weather-agent-wasting-577-of-its-input-tokens-and-crashing-on-a-city-that-559",
+   "published_at": "2026-12-27T00:19:31Z",
+   "published_kst": "2026-12-27T09:19:31+09:00",
+   "reading_time_minutes": 7,
+   "tags": [
+    "devchallenge",
+    "sentrychallenge"
+   ],
+   "description": "A submission for the Sentry Agent Tracing Challenge — how tracing showed a small weather agent wasting 57.7% of its input tokens, and crashing on a city that doesn't exist.",
+   "reactions": 0,
+   "comments": 0
+  }
+ ]
+}
